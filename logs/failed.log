@@ -1,0 +1,44 @@
+{"ts":"2026-01-30T15:25:23.496Z","to":"densteph0411@gmail.com","error":"Missing env for sender3"}
+{"ts":"2026-02-09T12:03:11.690Z","sender":"densteph209@gmail.com","to":"ilopezambrosioni@gmail.com","error":"Connection closed"}
+{"ts":"2026-02-09T13:33:54.215Z","to":"kirillcoder@gmail.com","error":"Missing env for sender5"}
+{"ts":"2026-02-09T13:40:34.923Z","to":"r.venkategowda@serrala.com","error":"Missing env for sender5"}
+{"ts":"2026-02-10T09:38:50.768Z","to":"r.venkategowda@serrala.com","error":"Missing env for sender1"}
+{"ts":"2026-02-10T09:42:11.826Z","to":"r.venkategowda@serrala.com","error":"Missing env for sender1"}
+{"ts":"2026-02-10T10:15:40.254Z","sender":"densteph6702@gmail.com","to":"juanpablocarrilloe@gmail.com","error":"Data command failed: 550-5.4.5 Daily user sending limit exceeded. For more information on Gmail\n550-5.4.5 sending limits go to\n550 5.4.5  https://support.google.com/a/answer/166852 5b1f17b1804b1-4834d7e74e5sm48047725e9.12 - gsmtp"}
+{"ts":"2026-02-10T10:16:02.934Z","sender":"densteph6702@gmail.com","to":"jpcarrillo@live.com","error":"Data command failed: 550-5.4.5 Daily user sending limit exceeded. For more information on Gmail\n550-5.4.5 sending limits go to\n550 5.4.5  https://support.google.com/a/answer/166852 ffacd0b85a97d-4362974b230sm36801164f8f.36 - gsmtp"}
+{"ts":"2026-02-12T12:48:18.058Z","sender":"densteph5540@gmail.com","to":"wylliamlima@gmail.com","error":"Connection closed"}
+{"ts":"2026-02-12T14:04:26.642Z","sender":"densteph4308@gmail.com","to":"wylliamlima@gmail.com","error":"queryA ETIMEOUT smtp.gmail.com"}
+{"ts":"2026-02-12T14:35:55.965Z","sender":"densteph0428@gmail.com","to":"fini@bitsquits.comfinimiron@gmail.com","error":"Can't send mail - all recipients were rejected: 553-5.1.3 The recipient address <fini@bitsquits.comfinimiron@gmail.com> is not a\n553-5.1.3 valid RFC 5321 address. For more information, go to\n553-5.1.3  https://support.google.com/a/answer/3221692 and review RFC 5321\n553 5.1.3 specifications. 956f58d0204a3-64afc98833bsm4929043d50.17 - gsmtp"}
+{"ts":"2026-02-12T14:41:45.469Z","sender":"densteph006@gmail.com","to":"fini@bitsquits.comfinimiron@gmail.com","error":"Can't send mail - all recipients were rejected: 553-5.1.3 The recipient address <fini@bitsquits.comfinimiron@gmail.com> is not a\n553-5.1.3 valid RFC 5321 address. For more information, go to\n553-5.1.3  https://support.google.com/a/answer/3221692 and review RFC 5321\n553 5.1.3 specifications. af79cd13be357-8cb2b1c8510sm350590785a.26 - gsmtp"}
+{"ts":"2026-02-12T15:01:05.117Z","sender":"densteph010@gmail.com","to":"fini@bitsquits.comfinimiron@gmail.com","error":"Can't send mail - all recipients were rejected: 553-5.1.3 The recipient address <fini@bitsquits.comfinimiron@gmail.com> is not a\n553-5.1.3 valid RFC 5321 address. For more information, go to\n553-5.1.3  https://support.google.com/a/answer/3221692 and review RFC 5321\n553 5.1.3 specifications. 6a1803df08f44-8971cc90783sm37803806d6.12 - gsmtp"}
+{"ts":"2026-02-12T15:01:46.584Z","sender":"densteph010@gmail.com","to":"fini@bitsquits.comfinimiron@gmail.com","error":"Can't send mail - all recipients were rejected: 553-5.1.3 The recipient address <fini@bitsquits.comfinimiron@gmail.com> is not a\n553-5.1.3 valid RFC 5321 address. For more information, go to\n553-5.1.3  https://support.google.com/a/answer/3221692 and review RFC 5321\n553 5.1.3 specifications. af79cd13be357-8cb2b214e4dsm360156385a.46 - gsmtp"}
+{"ts":"2026-02-12T15:11:56.680Z","sender":"densteph0411@gmail.com","to":"jessicacarvalho@hotmail.com","error":"Unexpected socket close"}
+{"ts":"2026-02-12T15:19:51.422Z","sender":"densteph209@gmail.com","to":"annafredholm1@gmail.com","error":"read ECONNRESET"}
+{"ts":"2026-02-12T15:20:09.602Z","sender":"densteph512@gmail.com","to":"maxime@branchlate.com","error":"connect EHOSTUNREACH 192.178.218.109:465"}
+{"ts":"2026-02-13T09:03:10.561Z","sender":"densteph107@gmail.com","to":"jakob@magnetico.se","error":"connect ETIMEDOUT 172.253.62.108:465"}
+{"ts":"2026-03-10T09:28:56.914Z","sender":"densteph512@gmail.com","to":"artiom.catruc@yahoo.com","error":"connect ETIMEDOUT 142.251.127.109:465"}
+{"ts":"2026-03-10T09:29:35.922Z","sender":"densteph107@gmail.com","to":"euugen_90@yahoo.com","error":"connect ETIMEDOUT 142.251.127.109:465"}
+{"ts":"2026-03-10T09:32:05.293Z","sender":"densteph0420@gmail.com","to":"edinicolae10@gmail.com","error":"connect ETIMEDOUT 142.251.127.109:465"}
+{"ts":"2026-03-10T09:32:42.720Z","sender":"densteph319@gmail.com","to":"ganealex3@gmail.com","error":"connect ETIMEDOUT 142.251.127.109:465"}
+{"ts":"2026-03-10T09:53:04.123Z","sender":"densteph010@gmail.com","to":"ematabita14@gmail.com","error":"read ECONNRESET"}
+{"ts":"2026-03-10T10:29:45.574Z","sender":"densteph319@gmail.com","to":"octavianbusuioc184@yahoo.ro","error":"Connection closed"}
+{"ts":"2026-03-10T14:14:14.924Z","sender":"densteph319@gmail.com","to":"dimitardimitrov21f@gmail.com","error":"Connection closed"}
+{"ts":"2026-03-10T14:30:53.289Z","sender":"densteph107@gmail.com","to":"vkrastev1617@gmail.com","error":"connect ECONNABORTED 142.251.127.109:465"}
+{"ts":"2026-03-10T14:31:28.580Z","sender":"densteph0428@gmail.com","to":"antonbbogdanov@gmail.com","error":"Client network socket disconnected before secure TLS connection was established"}
+{"ts":"2026-03-10T14:31:48.891Z","sender":"densteph002@gmail.com","to":"lubomir07311@gmail.com","error":"connect EHOSTUNREACH 142.251.127.109:465"}
+{"ts":"2026-03-11T07:42:50.519Z","sender":"densteph107@gmail.com","to":"krasimirnedelchev@coherentsolutions.com","error":"Unexpected socket close"}
+{"ts":"2026-03-11T07:44:21.983Z","sender":"densteph002@gmail.com","to":"g.evlogiev@is-bg.net","error":"read ECONNRESET"}
+{"ts":"2026-03-11T07:46:11.627Z","sender":"densteph6702@gmail.com","to":"artemilingm@gmail.com","error":"Greeting never received"}
+{"ts":"2026-03-11T07:50:49.737Z","sender":"densteph006@gmail.com","to":"florinbadea046@gmail.com","error":"Connection closed"}
+{"ts":"2026-03-11T08:44:12.306Z","sender":"densteph107@gmail.com","to":"sauciucmatei@gmail.com","error":"connect ETIMEDOUT 142.251.127.108:465"}
+{"ts":"2026-03-11T08:44:51.785Z","sender":"densteph0428@gmail.com","to":"octavian.udrea@ironsheep.tech","error":"connect ETIMEDOUT 142.251.127.108:465"}
+{"ts":"2026-03-11T08:45:31.210Z","sender":"densteph002@gmail.com","to":"valeria.cotruta@gravity-core.com","error":"connect ETIMEDOUT 142.251.127.108:465"}
+{"ts":"2026-03-11T08:46:10.820Z","sender":"densteph006@gmail.com","to":"andrei.damian72@yahoo.com","error":"connect ETIMEDOUT 142.251.127.108:465"}
+{"ts":"2026-03-11T08:46:27.125Z","sender":"densteph4308@gmail.com","to":"andreigheorghiu99@gmail.com","error":"connect ECONNABORTED 142.251.127.108:465"}
+{"ts":"2026-03-11T08:46:42.565Z","sender":"densteph6702@gmail.com","to":"alexandru@growcentric.ro","error":"connect EHOSTUNREACH 142.251.127.108:465"}
+{"ts":"2026-03-11T09:05:02.146Z","sender":"densteph209@gmail.com","to":"sauciucmatei@gmail.com","error":"getaddrinfo ENOTFOUND smtp.gmail.com"}
+{"ts":"2026-03-11T09:05:31.337Z","sender":"densteph1771@gmail.com","to":"octavian.udrea@ironsheep.tech","error":"getaddrinfo ENOTFOUND smtp.gmail.com"}
+{"ts":"2026-03-11T12:35:57.380Z","sender":"densteph5540@gmail.com","to":"ciolocaandrei@yahoo.com","error":"read ECONNRESET"}
+{"ts":"2026-03-11T12:36:34.281Z","sender":"densteph4417@gmail.com","to":"marinel.amariei97@yahoo.com","error":"connect ETIMEDOUT 142.251.127.109:465"}
+{"ts":"2026-03-11T12:37:18.097Z","sender":"densteph2313@gmail.com","to":"murarustefaan@gmail.com","error":"read ECONNRESET"}
+{"ts":"2026-03-11T12:49:55.822Z","sender":"densteph107@gmail.com","to":"andreigheorghe901@gmail.com","error":"Connection closed"}

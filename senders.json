@@ -1,0 +1,164 @@
+[
+  {
+    "id": "sender1",
+    "fromName": "Dennis",
+    "fromEmailEnv": "SENDER1_USER",
+    "passEnv": "SENDER1_PASS",
+    "host": "smtp.gmail.com",
+    "port": 465,
+    "secure": true,
+    "dailyLimit": 40
+  },
+  {
+    "id": "sender2",
+    "fromName": "Dennis",
+    "fromEmailEnv": "SENDER2_USER",
+    "passEnv": "SENDER2_PASS",
+    "host": "smtp.gmail.com",
+    "port": 465,
+    "secure": true,
+    "dailyLimit": 40
+  },
+  {
+    "id": "sender5",
+    "fromName": "Dennis",
+    "fromEmailEnv": "SENDER5_USER",
+    "passEnv": "SENDER5_PASS",
+    "host": "smtp.gmail.com",
+    "port": 465,
+    "secure": true,
+    "dailyLimit": 40
+  },
+  {
+    "id": "sender6",
+    "fromName": "Dennis",
+    "fromEmailEnv": "SENDER6_USER",
+    "passEnv": "SENDER6_PASS",
+    "host": "smtp.gmail.com",
+    "port": 465,
+    "secure": true,
+    "dailyLimit": 40
+  },
+  {
+    "id": "sender7",
+    "fromName": "Dennis",
+    "fromEmailEnv": "SENDER7_USER",
+    "passEnv": "SENDER7_PASS",
+    "host": "smtp.gmail.com",
+    "port": 465,
+    "secure": true,
+    "dailyLimit": 40
+  },
+  {
+    "id": "sender8",
+    "fromName": "Dennis",
+    "fromEmailEnv": "SENDER8_USER",
+    "passEnv": "SENDER8_PASS",
+    "host": "smtp.gmail.com",
+    "port": 465,
+    "secure": true,
+    "dailyLimit": 40
+  },
+  {
+    "id": "sender9",
+    "fromName": "Dennis",
+    "fromEmailEnv": "SENDER9_USER",
+    "passEnv": "SENDER9_PASS",
+    "host": "smtp.gmail.com",
+    "port": 465,
+    "secure": true,
+    "dailyLimit": 40
+  },
+  {
+    "id": "sender10",
+    "fromName": "Dennis",
+    "fromEmailEnv": "SENDER10_USER",
+    "passEnv": "SENDER10_PASS",
+    "host": "smtp.gmail.com",
+    "port": 465,
+    "secure": true,
+    "dailyLimit": 40
+  },
+  {
+    "id": "sender11",
+    "fromName": "Dennis",
+    "fromEmailEnv": "SENDER11_USER",
+    "passEnv": "SENDER11_PASS",
+    "host": "smtp.gmail.com",
+    "port": 465,
+    "secure": true,
+    "dailyLimit": 40
+  },
+  {
+    "id": "sender12",
+    "fromName": "Dennis",
+    "fromEmailEnv": "SENDER12_USER",
+    "passEnv": "SENDER12_PASS",
+    "host": "smtp.gmail.com",
+    "port": 465,
+    "secure": true,
+    "dailyLimit": 40
+  },
+  {
+    "id": "sender13",
+    "fromName": "Dennis",
+    "fromEmailEnv": "SENDER13_USER",
+    "passEnv": "SENDER13_PASS",
+    "host": "smtp.gmail.com",
+    "port": 465,
+    "secure": true,
+    "dailyLimit": 40
+  },
+  {
+    "id": "sender14",
+    "fromName": "Dennis",
+    "fromEmailEnv": "SENDER14_USER",
+    "passEnv": "SENDER14_PASS",
+    "host": "smtp.gmail.com",
+    "port": 465,
+    "secure": true,
+    "dailyLimit": 40
+  },
+  {
+    "id": "sender15",
+    "fromName": "Dennis",
+    "fromEmailEnv": "SENDER15_USER",
+    "passEnv": "SENDER15_PASS",
+    "host": "smtp.gmail.com",
+    "port": 465,
+    "secure": true,
+    "dailyLimit": 40
+  },
+  {
+    "id": "sender16",
+    "fromName": "Dennis",
+    "fromEmailEnv": "SENDER16_USER",
+    "passEnv": "SENDER16_PASS",
+    "host": "smtp.gmail.com",
+    "port": 465,
+    "secure": true,
+    "dailyLimit": 40
+  },
+  {
+    "id": "sender17",
+    "fromName": "Dennis",
+    "fromEmailEnv": "SENDER17_USER",
+    "passEnv": "SENDER17_PASS",
+    "host": "smtp.gmail.com",
+    "port": 465,
+    "secure": true,
+    "dailyLimit": 40
+  },
+  {
+    "id": "sender18",
+    "fromName": "Dennis",
+    "fromEmailEnv": "SENDER18_USER",
+    "passEnv": "SENDER18_PASS",
+    "host": "smtp.gmail.com",
+    "port": 465,
+    "secure": true,
+    "dailyLimit": 40
+  }
+]
+
+

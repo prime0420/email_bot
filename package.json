@@ -1,0 +1,23 @@
+{
+  "name": "contactout-email-bot",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/run.js",
+  "scripts": {
+    "start": "node src/run.js",
+    "extract": "node src/extract.js",
+    "extract:gmail": "node src/extract_gmail.js",
+    "extract:contactout": "node src/extract_contactout.js",
+    "login": "node src/login.js",
+    "run": "node src/run.js"
+  },
+  "dependencies": {
+    "csv-parse": "^6.1.0",
+    "csv-writer": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "imap": "^0.8.19",
+    "mailparser": "^3.9.3",
+    "nodemailer": "^6.9.3",
+    "puppeteer": "^21.0.0"
+  }
+}
